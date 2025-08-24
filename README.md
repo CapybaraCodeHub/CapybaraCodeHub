@@ -1,17 +1,9 @@
-<div align="center">
+## Welcome to my GitHub!
 
-![Natalia Barakova](https://github.com/CapybaraCodeHub.png?size=150)
+My name is **Natalia Barakova**. I'm a **Junior QA Engineer** passionate about software quality and testing. Currently building my career in Quality Assurance with a focus on both manual and automated testing approaches.
 
-# Natalia Barakova
+## My QA Journey
 
-**CapybaraCodeHub** · **she/her**
+**Completed:** Professional retraining courses at **Tomsk State University** for Manual QA Engineer - mastered theory, practice, and tools
 
-[![Follow](https://img.shields.io/github/followers/CapybaraCodeHub?label=Follow&style=social)](https://github.com/CapybaraCodeHub)
-
----
-
-📍 **Mexico**
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-natalia--barakova-0077B5?style=flat&logo=linkedin)](https://www.linkedin.com/in/natalia-barakova/)
-
-</div>
+**Currently studying:** QA Automation at **[RedRover School](https://github.com/RedRoverSchool)** - learning programming fundamentals, SQL, and technical English
