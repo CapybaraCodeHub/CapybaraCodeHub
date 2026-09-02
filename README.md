@@ -2,51 +2,71 @@
 
 ### Data & Brand Analytics · Python · Data Visualization
 
-I work with data, build visualizations and use Python for analysis, automation and small practical tools.
+I work with data, Python and enterprise systems — analyzing information, finding inconsistencies and turning repetitive work into useful tools.
 
-My current focus is **brand analytics, data visualization and Python-based data analysis**.
+Currently, I'm especially interested in **brand analytics, data visualization and AI-assisted development**.
 
 📍 Mexico · UTC−5
-🌎 English B1 · Español B1 · Russian Native
+🌎 English B1 · Español B1 · Русский — родной
 
-## What I work with
+---
 
-📊 **Data & Analytics**
-Python · pandas · Plotly · openpyxl · SQL
-Data Analysis · Brand Analytics · Data Visualization · Data Quality
+## What I do
 
-🐍 **Python & Automation**
-FastAPI · Data Processing · Workflow Automation · AI-assisted Development
+📊 **Data & Analytics** — data analysis, visualization, data quality, brand analytics
 
-🧪 **QA & Integrations**
-1C Testing · Integration Testing · API Testing · Data Validation
-Postman · REST · JSON · Vanessa Automation
+🐍 **Python** — data processing, automation, small tools and APIs
 
-🏢 **Enterprise Systems**
-1C ERP · 1C MDM · 1C CRM · DATAREON · Business Process Analysis
+🧪 **QA & Integrations** — 1C, API and integration testing, data flows and validation
 
-## Background
+🏢 **Business Systems** — 1C ERP / MDM / CRM, DATAREON and business processes
 
-My background combines **8 years of experience in accounting and 1C systems** with professional experience in **QA, enterprise systems and integration testing**.
+---
 
-Working with business systems has given me a strong understanding of business processes, structured data and how information moves between systems.
+## Selected work
 
-Today, I'm expanding this experience into **brand analytics, data analysis and visualization with Python**.
+### 🔒 Integration Data Quality Analyzer
 
-## Selected Work
+Python tool that analyzes integration data against technical specifications, detects inconsistencies and generates HTML and Excel reports.
 
-📊 **Brand Analytics & Visualization**
-Brand share, sentiment and dynamics analysis using Python and data visualization.
+`Python` `JSON` `openpyxl` `Data Quality` `Reporting`
 
-🐍 **Python Tools**
-Small Python tools for data processing and workflow automation.
+### 🔒 Product Name Validation Service
 
-🧪 **QA & Enterprise Data**
-Professional experience testing 1C systems, APIs and integrations, including data validation and analysis of data flows between enterprise systems.
+FastAPI service for automated product name validation and data quality checks in enterprise integrations.
 
-> Some of my professional Python and automation projects were developed for internal company use and cannot be shared publicly.
+`Python` `FastAPI` `Pydantic` `REST API` `Data Validation`
 
-## Tech
+### 🌐 Text Formatter
 
-`Python` `pandas` `Plotly` `openpyxl` `FastAPI` `SQL` `Postman` `REST API` `JSON` `Git` `GitHub` `1C` `DATAREON`
+A small public Python tool for text normalization and formatting.
 
+**[Live demo →](https://huggingface.co/spaces/CapybaraCodeHub/Text_formatter)**
+
+> 🔒 Some of my professional projects are internal, so their source code and production data cannot be shared publicly.
+
+---
+
+## A little background
+
+Before moving into IT, I spent **8 years working in accounting and 1C systems**.
+
+Then came QA, enterprise systems, integrations, Python — and eventually a growing interest in data analytics and visualization.
+
+So yes, I know both what a REST API is and why numbers sometimes don't reconcile. :)
+
+---
+
+### Немного по-русски
+
+Люблю превращать хаотичные данные в что-то понятное: таблицу, график, отчёт или маленький инструмент, который избавляет от ручной работы.
+
+А ещё мне интересно не просто найти ошибку, а понять, **почему она появилась**.
+
+---
+
+`Python` · `pandas` · `Plotly` · `openpyxl` · `FastAPI` · `SQL` · `REST API` · `1C` · `DATAREON`
+
+🌴 Working from Mexico in **UTC−5**
+
+[LinkedIn](#) · [Hugging Face](https://huggingface.co/CapybaraCodeHub)
